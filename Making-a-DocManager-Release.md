@@ -18,4 +18,20 @@ $ ./make_devsetup.sh
 $ python setup.py test
 ```
 
-5. Build the RPM package in OBS.
+5. Commit all your changes.
+
+6. Finish release branch:
+   ```
+$ git flow release finish
+```
+
+7. Push your changes:
+   ```
+$ git push
+$ git push --tags
+$ git checkout master
+$ git push
+$ git checkout develop
+```
+
+8. Build the RPM package in OBS.
