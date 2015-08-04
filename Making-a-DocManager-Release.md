@@ -9,7 +9,8 @@ $ git flow release start RELEASE
 
 2. Add all your bugfixes in the `ChangeLog` file. Try to add issue numbers and collect your entries in the sections Bugfixes, New features, and Miscellaneous. Some section may be left empty.
 
-3. Raise your version number in
+3. Raise your version number with `bumpversion patch` (to raise from a.b.c to a.b.c+1) or `bumpversion minor` (to raise from a.b.c to a.b+1.0). These files are currently affected:
+
   * `docmanager/__init__.py`
   * `man/xml/docmanager.xml`
   * `setup.py`
