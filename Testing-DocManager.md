@@ -3,7 +3,7 @@ To test DocManager, do the following:
 1. Clone or fork this repository if you haven't done so.
 1. Create a Python virtual environment:
 
-        $ pyenv env
+        $ pyvenv env
 
 1. Activate the Python virtual environment:
 
