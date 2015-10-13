@@ -9,10 +9,12 @@ To test DocManager, do the following:
 
         $ . env/bin/activate
 
-1. Install all requirements (you need the `python3-devel` package):
+1. Install all requirements (you need the `python3-devel` package and probably more. Watch for error messages):
 
         $ pip install -r requirements.txt
 
 1. Run the test suite:
 
         $ py.test test
+
+1. To make the environment inactive, run `deactivate`.
