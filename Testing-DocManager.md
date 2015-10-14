@@ -9,6 +9,10 @@ To test DocManager, do the following:
 
         $ . env/bin/activate
 
+1. Upgrade `pip` and `setuptools`:
+
+        $ pip install -U pip setuptools
+
 1. Install all requirements (you need the `python3-devel` package and probably more. Watch for error messages):
 
         $ pip install -r requirements.txt
