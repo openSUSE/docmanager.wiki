@@ -1,4 +1,4 @@
-Before you go further you need to have create a release first (see [Making a DocManager Release](https://github.com/openSUSE/docmanager/wiki/Making-a-DocManager-Release)). In order to create a new RPM package in `Documentation:Tools`, do the following:
+First, create a release, as described in [Making a DocManager Release](https://github.com/openSUSE/docmanager/wiki/Making-a-DocManager-Release)). Then, to create a new RPM package in `Documentation:Tools`:
 
 1. Download the package from GitHub (replace `RELEASE` with your current release number):
    ```
@@ -18,7 +18,7 @@ $ bznew docmanager-RELEASE.tar.gz
 4. Create a new changelog entry by copying the text from the `ChangeLog` file:
    ```
 $ osc vc
-# Add the text corpus into the entry
+# Add the changelog text into the entry
 ```
 
 5. Change the version number in the `.spec` file.
